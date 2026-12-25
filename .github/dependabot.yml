@@ -11,3 +11,9 @@ updates:
       all-pip-dependencies:
         patterns:
           - "*"
+  # This project uses bun.lock. Leave the pnpm weather agent separate.
+  - package-ecosystem: "bun"
+    directory: "/advance_ai_agents/ai-hedgefund"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 1
